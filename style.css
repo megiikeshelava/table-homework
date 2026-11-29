@@ -1,0 +1,22 @@
+section{
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+table, th, td{
+    border: 1px solid purple;
+}
+
+table{
+    caption{
+        margin-block: 100px 50px;
+        font-size: 42px;
+    }
+
+    th, td{
+        padding: 10px 20px;
+        text-align: center;
+    }
+}
